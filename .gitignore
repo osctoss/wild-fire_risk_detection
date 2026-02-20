@@ -1,0 +1,111 @@
+# ──────────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ──────────────────────────────────────────────
+# Virtual environments
+# ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ──────────────────────────────────────────────
+# Jupyter Notebooks
+# ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ──────────────────────────────────────────────
+# Data files (large / raw / processed)
+# ──────────────────────────────────────────────
+data/raw/
+data/processed/
+data/oof/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.zip
+*.tar.gz
+*.tar.bz2
+*.gz
+
+# ──────────────────────────────────────────────
+# Trained model artifacts
+# ──────────────────────────────────────────────
+models/trained/
+models/calibration/
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# ──────────────────────────────────────────────
+# Submissions / competition outputs
+# ──────────────────────────────────────────────
+submissions/
+
+# ──────────────────────────────────────────────
+# Logs & experiment tracking
+# ──────────────────────────────────────────────
+logs/
+experiments/
+*.log
+mlruns/
+wandb/
+.neptune/
+
+# ──────────────────────────────────────────────
+# IDE / editor files
+# ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# ──────────────────────────────────────────────
+# OS generated files
+# ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ──────────────────────────────────────────────
+# Secrets & credentials
+# ──────────────────────────────────────────────
+.env
+.env.*
+secrets.yaml
+secrets.json
+credentials.json
+*.key
+*.pem
+
+# ──────────────────────────────────────────────
+# Keep empty folders in version control
+# ──────────────────────────────────────────────
+!.gitkeep
+!**/.gitkeep
